@@ -46,7 +46,7 @@ Built and verified small network topologies with **wired and wireless end device
 
 ## 📸 Screenshot Evidence
 
-> 💾 **[Download Screenshots PDF](docs/packet-tracer-networking-projects-screenshots.pdf)**
+> 💾 **[Download Screenshots PDF](Docs/packet-tracer-networking-Project.pdf)**
 
 The PDF shows network topologies, cabling, DHCP verification, router DHCP configuration, NAT and PDU examination, DNS and web access, command-line connectivity tests, wireless setup, and web-access verification.
 
